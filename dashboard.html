@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SkillUp Dashboard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #a8c0ff, #3f2b96);
+      margin: 0;
+      padding: 0;
+      color: #fff;
+    }
+
+    .top-bar {
+      background: rgba(35, 35, 100, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 18px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .top-bar h2 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 600;
+    }
+
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .top-bar input[type="text"] {
+      padding: 10px 14px;
+      font-size: 14px;
+      border-radius: 8px;
+      border: none;
+      width: 240px;
+    }
+
+    .top-bar a {
+      color: white;
+      background-color: #6c5ce7;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .top-bar a:hover {
+      background-color: #4834d4;
+    }
+
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .welcome {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(15px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      border-radius: 18px;
+      padding: 30px 25px;
+      margin: 20px auto;
+      max-width: 600px;
+      transition: transform 0.3s ease, box-shadow 0.3s;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #e0e0e0;
+    }
+
+    #results {
+      display: none;
+      position: absolute;
+      top: 70px;
+      right: 160px;
+      background: white;
+      color: black;
+      border-radius: 6px;
+      padding: 10px;
+      max-width: 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+    }
+
+    #results a {
+      display: block;
+      padding: 8px;
+      text-decoration: none;
+      color: #333;
+      border-bottom: 1px solid #ddd;
+    }
+
+    #results a:hover {
+      background-color: #f1f1f1;
+    }
+
+    @media (max-width: 700px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .top-bar input[type="text"] {
+        width: 100%;
+      }
+
+      .right-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <h2>SkillUp Dashboard</h2>
+    <div class="right-controls">
+      <input type="text" placeholder="Search..." id="searchInput">
+      <a href="profile.html">Edit Profile</a>
+    </div>
+  </div>
+
+  <ul id="results" style="list-style: none; margin: 0;"></ul>
+
+  <div class="section">
+    <div class="welcome">
+      Welcome, <span id="userName">Guest</span>! 👋
+    </div>
+
+    <div class="card" onclick="window.location.href='skills.html'">
+      <h3>💡 Skill Development</h3>
+      <p>Start learning top skills like Python, Communication, Data Science, and more!</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='exams.html'">
+      <h3>📝 Exam Preparation</h3>
+      <p>Practice GATE, Aptitude, Interview MCQs with daily targets!</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='jobmap.html'">
+      <h3>📍 Top Trending Job Map</h3>
+      <p>Explore trending career paths and job roles in your field using our job map!</p>
+    </div>
+  </div>
+
+  <script>
+    const topics = [
+      { title: "Python Programming", page: "python.html" },
+      { title: "Data Science", page: "datascience.html" },
+      { title: "Communication Skills", page: "communication.html" },
+      { title: "GATE Preparation", page: "gate.html" },
+      { title: "NEET Preparation", page: "NEET.html" },
+      { title: "SSC Preparation", page: "SSC.html" },
+      { title: "RRB Preparation", page: "RRB.html" },
+      { title: "JEE Preparation", page: "JEE.html" },
+      { title: "AMCAT Preparation", page: "AMCAT.html" },
+      { title: "UPSC Preparation", page: "UPSC.html" },
+      { title: "tech questions", page: "tech.html" },
+      { title: "HR questions", page: "hrques.html" },
+      { title: "DO AND DON'T tips", page: "doques.html" },
+      { title: "Mock interview questions", page: "mockques.html" },
+      { title: "company based questions", page: "comques.html" },
+      { title: "coding questions", page: "codques.html" },
+      { title: "body language tips", page: "bodytips.html" },
+      { title: "Project discussion", page: "proques.html" },
+      { title: "AI", page: "tech-jobs.html" },
+      { title: "ML", page: "tech-jobs.html" },
+      { title: "Full Stack", page: "tech-jobs.html" },
+      { title: "Cybersecurity", page: "tech-jobs.html" },
+      { title: "Cloud Computing", page: "tech-jobs.html" },
+      { title: "DevOps Engineer", page: "tech-jobs.html" },
+      { title: "Blockchain Developer", page: "tech-jobs.html" },
+      { title: "UPSC Civil Services", page: "govt-jobs.html" },
+      { title: "SSC Exams", page: "govt-jobs.html" },
+      { title: "Banking Jobs", page: "govt-jobs.html" },
+      { title: "Teaching Jobs", page: "govt-jobs.html" },
+      { title: "Judiciary Exams", page: "govt-jobs.html" },
+      { title: "Defense Services", page: "govt-jobs.html" },
+      { title: "Railway Exams", page: "govt-jobs.html" },
+      { title: "State PSC Jobs", page: "govt-jobs.html" },
+      { title: "Scientific Jobs", page: "govt-jobs.html" },
+      { title: "Police Jobs", page: "govt-jobs.html" },
+      { title: "TNPSC Preparation", page: "TNPSC.html" },
+      { title: "Aptitude Practice", page: "aptitude.html" }
+    ];
+
+    const searchInput = document.getElementById("searchInput");
+    const resultBox = document.getElementById("results");
+
+    searchInput.addEventListener("keyup", function () {
+      const input = this.value.trim().toLowerCase();
+      resultBox.innerHTML = "";
+
+      if (!input) {
+        resultBox.style.display = "none";
+        return;
+      }
+
+      const filtered = topics.filter(t => t.title.toLowerCase().includes(input));
+      if (filtered.length) {
+        resultBox.style.display = "block";
+        filtered.forEach(item => {
+          const li = document.createElement("li");
+          li.innerHTML = `<a href="${item.page}">${item.title}</a>`;
+          resultBox.appendChild(li);
+        });
+      } else {
+        resultBox.style.display = "none";
+      }
+    });
+
+    // Load name from localStorage
+    document.getElementById("userName").textContent = localStorage.getItem("userName") || "Guest";
+  </script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Technical Interview Q&A</title>
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef1f5;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #1f2937;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding: 10px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      overflow-y: auto;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #ffffff;
+      border-bottom: 1px solid #3b3b3b;
+      padding-bottom: 10px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #d1d5db;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    .sidebar a:hover {
+      color: #60a5fa;
+    }
+
+    .content {
+      margin-left: 270px;
+      padding: 40px;
+      flex-grow: 1;
+    }
+
+    .back-button {
+      position: fixed;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #000000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #388e3c;
+    }
+
+    .question {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .question h2, .question h3 {
+      font-size: 20px;
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+
+    .question p, .answer {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    code {
+      background-color: #f4f4f4;
+      padding: 5px;
+      display: inline-block;
+      border-radius: 5px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Navigation</h2>
+    <a href="#q1">1. Stack and Queue</a>
+    <a href="#q2">2. Binary Search</a>
+    <a href="#q3">3. recursion</a>
+    <a href="#q4">4. Hash Table</a>
+    <a href="#q5">5.  Array and Linked List</a>
+    <a href="#q6">6. Why hire you?</a>
+    <a href="#q7">7. Pressure</a>
+    <a href="#q8">8. Challenge</a>
+    <a href="#q9">9. Motivation</a>
+    <a href="#q10">10. Teamwork</a>
+    <a href="#q11">11. Sorting</a>
+    <a href="#q12">12. cycle in a linked list</a>
+    <a href="#q13">13.  backtracking</a>
+    <a href="#q14">14. greedy algorithms</a>
+    <a href="#q15">15. graph</a>
+    <a href="#q16">16. memoization</a>
+    <a href="#q17">17. heap</a>
+    <a href="#q18">18.pass by value and pass by reference</a>
+    <a href="#q19">19.  tail recursion</a>
+    <a href="#q20">20. hallow copy and a deep copy</a>
+  </div>
+
+  <a href="interview.html" class="back-button">&larr; Back</a>
+
+  <div class="content">
+    <h1>Top HR Interview Questions and Answers</h1>
+
+    <div class="question" id="q1">
+      <h2>1. What is the difference between Stack and Queue?</h2>
+      <p><strong>Answer:</strong> Stack follows <strong>LIFO</strong> (Last In First Out), whereas Queue follows <strong>FIFO</strong> (First In First Out). Stack uses operations like <code>push()</code> and <code>pop()</code>, while Queue uses <code>enqueue()</code> and <code>dequeue()</code>.</p>
+    </div>
+
+
+    <div class="question" id="q2">
+      <h2>2.Explain the time complexity of Binary Search.</h2>
+      <p><strong>Answer:</strong> Binary Search has a time complexity of <strong>O(log n)</strong> as it repeatedly divides the array in half to find the target element.</p>
+    </div>
+
+    
+
+   <div class="question" id="q3">
+    <h2>3. What is recursion?</h2>
+    <p><strong>Answer:</strong>  Recursion is a technique where a function calls itself to solve a problem in smaller instances. Base and recursive cases are essential.</p>
+  </div>
+
+   <div class="question" id="q4">
+    <h2>4. What is a Hash Table?</h2>
+    <p><strong>Answer:</strong>  A hash table maps keys to values using a hash function. It allows <strong>O(1)</strong> average time for search, insert, and delete operations.</p>
+  </div>
+
+  <div class="question" id="q5">
+    <h2>5.  What is the difference between Array and Linked List?</h2>
+    <p><strong>Answer:</strong>  Arrays are fixed in size and allow random access. Linked Lists are dynamic and efficient in insertion/deletion but have sequential access.</p>
+  </div>
+
+   <div class="question" id="q6">
+    <h2>6. Why should we hire you?</h2>
+    <p><strong>Answer:</strong>A binary tree is a hierarchical structure in which each node has at most two children: left and right.</p>
+  </div>
+
+   <div class="question" id="q7">
+    <h2>7. How do you handle pressure?</h2>
+    <p><strong>Answer:</strong> BFS explores level-by-level using a queue, while DFS explores depth-wise using a stack or recursion.</p>
+
+  <div class="question" id="q8">
+    <h2>8. Describe a challenge you faced and how you handled it.</h2>
+    <p><strong>Answer:</strong  Big-O notation expresses the worst-case time complexity of an algorithm in terms of input size, denoted as <code>O(n)</code>, <code>O(log n)</code>, etc.</p>
+  </div>
+
+   <div class="question" id="q9">
+    <h2>9. What motivates you?</h2>
+    <p><strong>Answer:</strong>  Dynamic Programming solves problems by breaking them into overlapping subproblems and storing results to avoid recomputation..</p>
+  </div>
+
+  <div class="question" id="q10">
+    <h2>10. Are you a team player?</h2>
+    <p><strong>Answer:</strong>  It uses two pointers to iterate from different directions to solve problems like searching pairs or reversing arrays efficiently.</p>
+  </div>
+
+
+
+
+
+
+   <div class="question" id="q11">
+    <h2>11.  What are the types of sorting algorithms?</h2>
+    <p><strong>Answer:</strong>  Common types include Bubble Sort, Selection Sort, Merge Sort, Quick Sort, and Insertion Sort. Merge and Quick are most efficient.</p>
+  </div>
+
+   <div class="question" id="q12">
+    <h2>12.  How do you detect a cycle in a linked list?.</h2>
+    <p><strong>Answer:</strong>Use Floyd’s Cycle Detection Algorithm (Tortoise & Hare), which uses two pointers moving at different speeds.</p>
+  </div>
+
+  <div class="question" id="q13">
+    <h2>13.  What is backtracking?</h2>
+    <p><strong>Answer:</strong>  A method to build solutions incrementally and abandon them if they are not feasible (e.g., N-Queens, Sudoku).</p>
+  </div>
+
+  <div class="question" id="q14">
+    <h2>14. What are greedy algorithms?</h2>
+    <p><strong>Answer:</strong> Greedy algorithms make the optimal choice at each step hoping to find the global optimum. Example: Activity Selection, Huffman Coding.</p>
+  </div>
+
+  <div class="question" id="q15">
+    <h2>15. What is a graph?</h2>
+    <p><strong>Answer:</strong>  A graph is a collection of nodes (vertices) connected by edges. It can be directed or undirected, weighted or unweighted.
+      </div></p>
+  </div>
+
+  <div class="question" id="q16">
+    <h2>16. What is memoization?</h2>
+    <p><strong>Answer:</strong>  Memoization is a technique in dynamic programming where intermediate results are stored to avoid recomputation.</p>
+    </div>
+
+   <div class="question" id="q17">
+    <h2>17.  What is a heap?</h2>
+    <p><strong>Answer:</strong>  A heap is a special tree-based data structure used in priority queues. It can be a Min Heap or Max Heap.</p>
+
+   <div class="question" id="q18">
+    <h2>18. Difference between pass by value and pass by reference?</h2>
+    <p><strong>Answer:</strong>  Pass by value copies data to function arguments; pass by reference provides access to original data. Java is pass-by-value (with object references).</p>
+  </div>
+
+   <div class="question" id="q19">
+    <h2>19. What is tail recursion?</h2>
+    <p><strong>Answer:</strong>  Tail recursion is a type of recursion where the recursive call is the last operation. Some compilers optimize it to prevent stack overflow.</p>
+  </div>
+
+   <div class="question" id="q20">
+    <h2>20. What is the difference between a shallow copy and a deep copy?</h2>
+    <p><strong>Answer:</strong>Shallow copy copies the object structure, but not the nested objects. Deep copy creates an entirely new copy including nested data..</p>
+  </div>
+   
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GATE Branches & Syllabus</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #b19ad6, #fcb9e8);
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-bar {
+      background-color: #51478e;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px;
+      color: #000000;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #060706;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .card a.syllabus {
+      background: #3f184d;
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>GATE Exams</h2>
+    </div>
+    <a href="exams.html">← Back to Exams</a>
+  </div>
+
+  <h2>Choose Your Branch to Explore</h2>
+
+  <div class="branches">
+
+    <div class="card">
+      <h3>Computer Science (CSE)</h3>
+      <p>Includes Data Structures, Algorithms, DBMS, OS, CN, TOC & more.</p>
+       <a href="gate-cse.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_CS_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3> Electronics & Communication (ECE)</h3>
+      <p>Focus on Signals, Communication, Networks, Devices, EMFT.</p>
+      <a href="gate-ece.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_EC_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3> Electrical Engineering (EEE)</h3>
+      <p>Power Systems, Machines, Analog & Digital Circuits, Control Systems.</p>
+      <a href="gate-eee.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_EE_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3> Mechanical Engineering (ME)</h3>
+      <p>Thermodynamics, Production, Design, Fluid Mechanics, Strength of Materials.</p>
+      <a href="gate-mech.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_ME_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3> Civil Engineering (CE)</h3>
+      <p>Structural Engineering, Transportation, GeoTech, Environmental Engineering.</p>
+      <a href="gate-civil.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_CE_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+  
+     <div class="card">
+      <h3>Aerospace Engineering (AE) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-aero.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_AE_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Agriculture Engineering (AG) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-agri.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_AG_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Architecture and planning Engineering (AR) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-arci and planning.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_AR_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Chemical Engineering(CH) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-chem.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_CH_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+
+    <div class="card">
+      <h3>Instrumentation Engineering(IN) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-instru.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_IN_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+
+    <div class="card">
+      <h3>Mining Engineering(MN) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-mine.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_MN_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Metallurgical Engineering(MT) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-mettular.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_MT_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Petroleum Engineering(PE) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-petro.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_PE_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Production and Industrial Engineering(PI) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-pro and indus.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_PI_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+
+    <div class="card">
+      <h3>Biomedical Engineering(BM) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-biomedi.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_BM_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+
+    <div class="card">
+      <h3>Environmental Scinces and Engineering(ES)</h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-env and engg.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_ES_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Geomatics Engineering(GE) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-geo.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_GE_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Naval Architecture and Marine Engineering(NM) </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-naval.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_NM_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Science and Artificial Engineering(DA)</h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate-aids.html">Explore</a>
+      <a href="https://gate2025.iitr.ac.in/doc/2025/GATE%20_DA_2025_Syllabus.pdf" class="syllabus" target="_blank">Download Syllabus</a>
+    </div>
+
+    
+    <div class="card">
+      <h3>GATE Preparation Videos </h3>
+      <p>Get GATE 2026-ready with complete syllabus coverage, solved examples, and PYQs — your one-stop guide for M.Tech, PSUs, and more.</p>
+      <a href="gate_videos.html">Explore</a>
+    </div>
+  </div>
+
+
+
+</body>
+</html>

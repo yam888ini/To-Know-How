@@ -1,0 +1,319 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Top Government Jobs</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #b6dbe7, #e6ffe6);
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-bar {
+      background-color: #6eaac4;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px;
+      color: #2e5d7d;
+    }
+
+    .search-container {
+      text-align: center;
+      margin: 20px auto;
+    }
+
+
+    #searchInput {
+      width: 300px;
+      padding: 10px;
+      border: 2px solid #4c90af;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    #searchBtn {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  background-color: #4c9baf;
+  color: white;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(192, 46, 46, 0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      background: #f0fff0;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #4f5556;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #4c95af;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Technical Job Paths</h2>
+    </div>
+    <a href="jobmap.html">← Back to Exams</a>
+  </div>
+  <h2>Popular Technical Job Roles</h2>
+
+  <div class="search-container">
+  <input type="text" id="searchInput" onkeyup="filterCards()" placeholder="🔍 Search job roles...">
+</div>
+
+
+
+  <div class="branches" id="jobCards">
+
+    
+    <div class="card">
+      <h3>Artificial Intelligence (AI)</h3>
+      <p>Work on intelligent systems, automation, and smart problem solving.</p>
+      <a href="ai.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Machine Learning (ML)</h3>
+      <p>Build predictive models and intelligent solutions with ML algorithms.</p>
+      <a href="ml.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Science</h3>
+      <p>Analyze, visualize, and draw insights from data using Python, R, SQL.</p>
+      <a href="data-science.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Full Stack Development</h3>
+      <p>Master frontend & backend web technologies like React, Node, MongoDB.</p>
+      <a href="fullstack.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Cybersecurity</h3>
+      <p>Protect systems and networks from cyber threats and vulnerabilities.</p>
+      <a href="cybersecurity.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Cloud Computing</h3>
+      <p>Work with AWS, Azure, GCP to deploy, scale, and manage cloud apps.</p>
+      <a href="cloud.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>DevOps Engineer</h3>
+      <p>Bridge development and operations using CI/CD, Docker, Kubernetes.</p>
+      <a href="devops.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Blockchain Developer</h3>
+      <p>Create decentralized applications using smart contracts and Web3.</p>
+      <a href="blockchain.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>UI/UX Designer</h3>
+      <p>Design intuitive and user-friendly digital experiences & interfaces.</p>
+      <a href="uiux.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>AR/VR Developer</h3>
+      <p>Build immersive experiences using Unity, Unreal, and WebXR.</p>
+      <a href="ar-vr.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Mobile App Developer</h3>
+      <p>Develop mobile apps using Android (Kotlin) or iOS (Swift/React Native).</p>
+      <a href="mobile.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Game Developer</h3>
+      <p>Design and develop engaging games using Unity, C#, Unreal Engine.</p>
+      <a href="gamedev.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Product Manager (Tech)</h3>
+      <p>Drive product vision, roadmap, and delivery in cross-functional teams.</p>
+      <a href="product-manager.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Data Engineer</h3>
+      <p>Build and manage pipelines, databases, and big data infrastructure.</p>
+      <a href="data-engineer.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>AI Researcher</h3>
+      <p>Push boundaries of AI in labs and academia; contribute to future tech.</p>
+      <a href="ai-research.html">Explore</a>
+    </div>
+
+     <div class="card">
+      <h3>Data Analyst</h3>
+      <p>Transform raw data into insights using tools like Excel, SQL, Power BI, and Python.</p>
+      <a href="data-analyst.html">Explore</a>
+    </div>
+
+
+   
+
+  </div>
+
+  <script>
+  function filterCards() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+      const text = card.innerText.toLowerCase();
+      card.style.display = text.includes(input) ? "block" : "none";
+    });
+  }
+</script>
+
+
+</body>
+</html>

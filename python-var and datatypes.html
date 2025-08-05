@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Introduction to Python - Tamil & English</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #000000;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #fefcff;
+    }
+
+    .category {
+      margin-bottom: 50px;
+    }
+
+    .video-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: white;
+      padding: 12px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+    }
+
+    .title {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .duration {
+      font-size: 13px;
+      color: #000000;
+      margin-top: 4px;
+    }
+
+    a.back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      background: #6a5acd;
+      color: white;
+      padding: 8px 14px;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .materials {
+      margin-top: 40px;
+    }
+
+    .materials h2 {
+      color: #fefcff;
+    }
+
+    .materials ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .materials a {
+      color: #87ceeb;
+      text-decoration: none;
+    }
+
+    .materials a:hover {
+      text-decoration: underline;
+    }
+
+    /* Search Bar */
+    .search-section {
+      margin: 20px 0;
+    }
+
+    .search-section input[type="text"] {
+      padding: 10px;
+      width: 60%;
+      border-radius: 6px;
+      border: none;
+      font-size: 14px;
+    }
+
+    .search-section button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #6a5acd;
+      color: white;
+      cursor: pointer;
+    }
+
+    .search-section button:hover {
+      background-color: #5a4ab2;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="python.html" class="back-btn">← Back to Topics</a>
+  <h1>Introduction to Python</h1>
+
+  <!-- 🔍 Search Bar -->
+  <div class="search-section">
+    <input type="text" id="searchInput" placeholder="Search videos...">
+    <button onclick="filterVideos()">Search</button>
+  </div>
+
+  <!-- English Videos -->
+  <div class="category">
+    <h2>English</h2>
+    <div class="video-container">
+     <div class="video-card"><iframe src="https://www.youtube.com/embed/_uQrJ0TkZlc"></iframe><div class="title">Full Course – freeCodeCamp</div><div class="duration">Duration: ⏱ 6h 14m 7s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/rfscVS0vtbw"></iframe><div class="title">Crash Course – Mosh</div><div class="duration">Duration: ⏱ 4h 26m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/kqtD5dpn9C8"></iframe><div class="title">Python for Beginners – Bro Code</div><div class="duration">Duration: ⏱ 2h 10m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/ERCMXc8x7mc"></iframe><div class="title">Python Basics – Simplilearn</div><div class="duration">Duration: ⏱ 1h 45m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/XKHEtdqhLK8"></iframe><div class="title">Python in 1 Hour – Tech with Tim</div><div class="duration">Duration: ⏱ 1h 0m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/WGJJIrtnfpk"></iframe><div class="title">Python for Data Science – Krish Naik</div><div class="duration">Duration: ⏱ 3h 5m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/C-gEQdGVXbk"></iframe><div class="title">Python Project for Beginners</div><div class="duration">Duration: ⏱ 2h 20m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/H1elmMBnykA"></iframe><div class="title">Python Variables – CodeWithHarry</div><div class="duration">Duration: ⏱ 25m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/-8n91btt5d8"></iframe><div class="title">Python Functions Explained</div><div class="duration">Duration: ⏱ 32m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/fqF9M92jzUo"></iframe><div class="title">Python Practice Projects</div><div class="duration">Duration: ⏱ 1h 30m</div></div>
+
+      
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/DInMru2Eq6E"></iframe><div class="title">Crash Course – Mosh</div><div class="duration">Duration: ⏱ 11m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/XIR20HH8mNY"></iframe><div class="title">Python for Beginners – Bro Code</div><div class="duration">Duration: ⏱ 7m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/V_Eds34UVCs"></iframe><div class="title">Python Basics – Simplilearn</div><div class="duration">Duration: ⏱ 52m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/4EaYeZyzIB0"></iframe><div class="title">Python in 1 Hour – Tech with Tim</div><div class="duration">Duration: ⏱ 7m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/woVJ4N5nl_s"></iframe><div class="title">Python for Data Science – Krish Naik</div><div class="duration">Duration: ⏱ 1h 31m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/XCKWZAtKTnU"></iframe><div class="title">Python Project for Beginners</div><div class="duration">Duration: ⏱ 36m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/AmR-yNqzmAw"></iframe><div class="title">Python Variables – CodeWithHarry</div><div class="duration">Duration: ⏱ 17m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/OAnhojwxiY8"></iframe><div class="title">Python Functions Explained</div><div class="duration">Duration: ⏱ 3m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/QtwMnPv72rc"></iframe><div class="title">Python Practice Projects</div><div class="duration">Duration: ⏱ 9m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/fnOoY8sfzOI"></iframe><div class="title">Python Functions Explained</div><div class="duration">Duration: ⏱ 32m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/b488XAjnE0M"></iframe><div class="title">Python Practice Projects</div><div class="duration">Duration: ⏱ 9m</div></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- Tamil Videos -->
+  <div class="category">
+    <h2> Tamil</h2>
+    <div class="video-container">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/HAxm8n9QY50"></iframe><div class="title">Python Tutorial – Tamil Tech</div><div class="duration">Duration: ⏱ 11h 59m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/m67-bOpOoPU"></iframe><div class="title">Python Basics – Edureka Tamil</div><div class="duration">Duration: ⏱ 9h 38m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/wd-CJlFRhzI"></iframe><div class="title">Python Full Course – Simplified Tamil</div><div class="duration">Duration: ⏱ 3m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/cGbytJvqyI8"></iframe><div class="title">Learn Python in Tamil – Muthu</div><div class="duration">Duration: ⏱ 10h 36m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/EWLFJg1twLo"></iframe><div class="title">Python Classes – Tamil Programming</div><div class="duration">Duration: ⏱ 15h 20m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/BDiil-TChgo"></iframe><div class="title">Python Real-time – Tamil Explained</div><div class="duration">Duration: ⏱ 6h 22m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/0yyHdGAJw8s"></iframe><div class="title">Python Basics – Tamil Simplified</div><div class="duration">Duration: ⏱ 7h 52m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/xl52fQS5E_Q"></iframe><div class="title">Python Projects – Tamil Tech</div><div class="duration">Duration: ⏱ 8m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/xErUnOKQbFw"></iframe><div class="title">Python Course Playlist – Tamil</div><div class="duration">Duration: ⏱ 2h 8m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/bpp7tYGg--o"></iframe><div class="title">Mastering Python – Tamil</div><div class="duration">Duration: ⏱ 3h 43m</div></div>
+
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/sCa2zHHASeg"></iframe><div class="title">Python Tutorial – Tamil Tech</div><div class="duration">Duration: ⏱ 3m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/VDClkhCxp-Q"></iframe><div class="title">Python Basics – Edureka Tamil</div><div class="duration">Duration: ⏱ 1h 33m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/KIhTNGuVun0"></iframe><div class="title">Python Full Course – Simplified Tamil</div><div class="duration">Duration: ⏱ 4m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/BOY5FuXWfew"></iframe><div class="title">Learn Python in Tamil – Muthu</div><div class="duration">Duration: ⏱ 16h 12m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/3RkSV5YxCRI"></iframe><div class="title">Python Classes – Tamil Programming</div><div class="duration">Duration: ⏱ 8m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/dUb28aGpbpg"></iframe><div class="title">Python Real-time – Tamil Explained</div><div class="duration">Duration: ⏱ 6m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/goFsvWUSwNc"></iframe><div class="title">Python Basics – Tamil Simplified</div><div class="duration">Duration: ⏱ 12m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/xl52fQS5E_Q"></iframe><div class="title">Python Projects – Tamil Tech</div><div class="duration">Duration: ⏱ 8m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/QW2z80yVh1w"></iframe><div class="title">Python Course Playlist – Tamil</div><div class="duration">Duration: ⏱ 16m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/8v37OD70yhQ"></iframe><div class="title">Mastering Python – Tamil</div><div class="duration">Duration: ⏱ 7m</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/7Sp3R6t1RNo"></iframe><div class="title">Mastering Python – Tamil</div><div class="duration">Duration: ⏱ 16m</div></div>
+    </div>
+  </div>
+
+  <!-- Materials Section -->
+  <div class="materials">
+    <h2>Downloadable Materials</h2>
+    <ul>
+      <li><a href="https://www.w3schools.com/python/python_intro.asp" target="_blank">🔗 W3Schools Python Intro</a></li>
+      <li><a href="https://docs.python.org/3/tutorial/index.html" target="_blank">🔗 Official Python Docs</a></li>
+      <li><a href="https://www.codewithharry.com/notes" target="_blank">📄 Download Notes (PDF)</a></li>
+    </ul>
+  </div>
+
+  <!-- JavaScript for Filtering -->
+  <script>
+    function filterVideos() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const cards = document.querySelectorAll('.video-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.title').textContent.toLowerCase();
+        if (title.includes(input)) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

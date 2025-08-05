@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gate Preparation </title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #000000;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #fefcff;
+    }
+
+    .category {
+      margin-bottom: 50px;
+    }
+
+    .video-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: white;
+      padding: 20px;
+      box-shadow: 0 4px 10 px rgba(0,0,0,0.1);
+      max-width: 2000px;
+      margin: auto;
+      border-radius: 60px;
+    }
+    
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+    }
+
+    .title {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .duration {
+      font-size: 13px;
+      color: #000000;
+      margin-top: 4px;
+    }
+
+    a.back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      background: #6a5acd;
+      color: white;
+      padding: 8px 14px;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .materials {
+      margin-top: 40px;
+    }
+
+    .materials h2 {
+      color: #fefcff;
+    }
+
+    .materials ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .materials a {
+      color: #87ceeb;
+      text-decoration: none;
+    }
+
+    .materials a:hover {
+      text-decoration: underline;
+    }
+
+    /* Search Section */
+    .search-section {
+      margin: 20px 0;
+    }
+
+    .search-section input[type="text"],
+    .search-section select {
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      margin-right: 10px;
+    }
+
+    .search-section button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #6a5acd;
+      color: white;
+      cursor: pointer;
+    }
+
+    .search-section button:hover {
+      background-color: #5a4ab2;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="gate.html" class="back-btn">← Back to Topics</a>
+  <h1>GATE</h1>
+
+  <!-- 🔍 Search & Filter -->
+  <div class="search-section">
+    <input type="text" id="searchInput" placeholder="Search videos...">
+    <select id="timeFilter">
+      <option value="all">All Durations</option>
+      <option value="short">Less than 10 mins</option>
+      <option value="medium">10–15 mins</option>
+      <option value="long">More than 15 mins</option>
+    </select>
+    <button onclick="filterVideos()">Search</button>
+  </div>
+
+  <!-- English Videos -->
+  <div class="category">
+    <h2>English</h2>
+    <div class="video-container">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/yIJc_DzD6T0"></iframe><div class="title">GATE Crash Course – 2026 Target</div><div class="duration">Duration: ⏱ 14m 47s </div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/7SWKQzS85-E"></iframe><div class="title">GATE CS - Roadmap</div><div class="duration">Duration: ⏱ 8m 47s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/qLesEZTgUrc"></iframe><div class="title">GATE-Revision </div><div class="duration">Duration: ⏱ 18m 11s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/xdkBs_0vcUE"></iframe><div class="title">GATE DA-Roadmap</div><div class="duration">Duration: ⏱ 18m 40s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube-nocookie.com/embed/PODgFLtirkM"></iframe><div class="title">Get GOvT. Exam-gate </div><div class="duration">Duration: ⏱ 13m 49s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/LYJ0jKlhjtc"></iframe><div class="title">GATE Exam Explain in Tamil</div><div class="duration">Duration: ⏱ 18m 17s</div></div>
+
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/mrctZ4BEid8?"></iframe><div class="title">GATE Exam Free Preparation</div><div class="duration">Duration: ⏱ 6m 27s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/QrDjiZGwrd8"></iframe><div class="title">GATE 2026 in-Mechanical Subject</div><div class="duration">Duration: ⏱ 9m 50s </div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/Vm0RE3UFdPU"></iframe><div class="title">GATE CS - Roadmap</div><div class="duration">Duration: ⏱ 6m 46s</div></div>
+       <div class="video-card"><iframe src="https://www.youtube.com/embed/IADuDzccEOI"></iframe><div class="title">GATE Exam Aptitude </div><div class="duration">Duration: ⏱ 18m 01s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/lu9-663ZMa0"></iframe><div class="title">Crack GATE in 6 Months</div><div class="duration">Duration: ⏱ 8m 4s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/W4ZL7Houg7o"></iframe><div class="title">GATE Roadmap in Telugu</div><div class="duration">Duration: ⏱ 15m 37s</div></div>
+    </div>
+  </div>
+
+  <!-- JavaScript for Filtering -->
+  <script>
+    function filterVideos() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const timeFilter = document.getElementById('timeFilter').value;
+      const cards = document.querySelectorAll('.video-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.title').textContent.toLowerCase();
+        const durationText = card.querySelector('.duration').textContent;
+        const match = durationText.match(/(\d+)m\s*(\d*)s?/);
+        let minutes = 0;
+
+        if (match) {
+          minutes = parseInt(match[1]);
+          if (match[2]) {
+            minutes += parseInt(match[2]) / 60;
+          }
+        }
+
+        const matchesSearch = title.includes(input);
+        let matchesTime = true;
+
+        if (timeFilter === "short") {
+          matchesTime = minutes < 10;
+        } else if (timeFilter === "medium") {
+          matchesTime = minutes >= 10 && minutes <= 15;
+        } else if (timeFilter === "long") {
+          matchesTime = minutes > 15;
+        }
+
+        if (matchesSearch && matchesTime) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+   <!-- JavaScript for Filtering -->
+  <script>
+    function filterVideos() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const timeFilter = document.getElementById('timeFilter').value;
+      const cards = document.querySelectorAll('.video-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.title').textContent.toLowerCase();
+        const durationText = card.querySelector('.duration').textContent;
+        const match = durationText.match(/(\d+)m\s*(\d*)s?/);
+        let minutes = 0;
+
+        if (match) {
+          minutes = parseInt(match[1]);
+          if (match[2]) {
+            minutes += parseInt(match[2]) / 60;
+          }
+        }
+
+        const matchesSearch = title.includes(input);
+        let matchesTime = true;
+
+        if (timeFilter === "short") {
+          matchesTime = minutes < 10;
+        } else if (timeFilter === "medium") {
+          matchesTime = minutes >= 10 && minutes <= 15;
+        } else if (timeFilter === "long") {
+          matchesTime = minutes > 15;
+        }
+
+        if (matchesSearch && matchesTime) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
+
+
+</body>
+</html>

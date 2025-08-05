@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Top Non-Tech Jobs</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fac57f, #e6f0ff);
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-bar {
+      background-color: #f4a261;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px;
+      color: #000000;
+    }
+
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      outline: none;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      background: #fff6ed;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #f4a261;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+    <div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Non Technical Job Maps</h2>
+    </div>
+    <a href="jobmap.html">← Back to Exams</a>
+  </div>
+
+  <h2>Roadmap For Trending Non-Tech Jobs</h2>
+
+  <!-- 🔍 Search Box -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search non-tech job roles..." onkeyup="filterCards()">
+  </div>
+
+  <div class="branches" id="cardContainer">
+
+    <div class="card">
+      <h3>Human Resources (HR)</h3>
+      <p>Manage recruitment, employee relations, payroll and organizational culture.</p>
+      <a href="hr.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Marketing & Sales</h3>
+      <p>Promote products, analyze markets, and drive revenue through campaigns.</p>
+      <a href="marketing.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Business Analyst</h3>
+      <p>Bridge business needs with data-driven decisions and system improvements.</p>
+      <a href="business-analyst.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Finance & Accounting</h3>
+      <p>Manage company budgets, audits, compliance, and financial strategies.</p>
+      <a href="finance.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Operations Manager</h3>
+      <p>Oversee daily business processes, logistics, supply chains, and efficiency.</p>
+      <a href="operations.html">Explore</a>
+    </div>
+
+       <div class="card">
+      <h3>Content Writer</h3>
+      <p>Create engaging articles, blogs, web content, and copywriting materials.</p>
+      <a href="contentwriter.html">Explore</a>
+    </div>
+
+
+    <div class="card">
+      <h3>Graphic Designer</h3>
+      <p>Design visuals for branding, marketing, digital content, and print media.</p>
+      <a href="design.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Customer Support</h3>
+      <p>Handle client queries, technical issues, and maintain customer satisfaction.</p>
+      <a href="support.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Event Management</h3>
+      <p>Plan and execute corporate events, weddings, and public functions.</p>
+      <a href="events.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Hotel Management</h3>
+      <p>Oversee hospitality services, operations, customer experience, and food services.</p>
+      <a href="hotel.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Logistics & Supply Chain</h3>
+      <p>Manage product flow, warehouse, distribution, and inventory control.</p>
+      <a href="logistics.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Law & Legal Advisor</h3>
+      <p>Support corporate legal needs, contracts, compliance, and legal research.</p>
+      <a href="legal.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Public Relations (PR)</h3>
+      <p>Build and maintain brand reputation with media and the public.</p>
+      <a href="pr.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Retail & Store Manager</h3>
+      <p>Manage retail operations, sales, and customer service in physical stores.</p>
+      <a href="retail.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Administration</h3>
+      <p>Office admin, front desk, and facility manager roles in companies and colleges.</p>
+      <a href="admin.html">Explore</a>
+    </div>
+
+  </div>
+
+  <!-- 🔍 JavaScript for Search -->
+  <script>
+    function filterCards() {
+      const input = document.getElementById("searchInput").value.toLowerCase();
+      const cards = document.querySelectorAll(".card");
+
+      cards.forEach(card => {
+        const title = card.querySelector("h3").innerText.toLowerCase();
+        if (title.includes(input)) {
+          card.style.display = "";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

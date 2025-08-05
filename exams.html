@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam Preparation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #dbc7fa, #e6e6fa);
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-bar {
+      background-color: #5f438d;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar h2 {
+      margin: 90;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 6px 12px;
+      border: 1px solid white;
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 30px;
+    }
+
+    .exam {
+      background: white;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .exam:hover {
+      background-color: #f0f0ff;
+      transform: scale(1.01);
+    }
+
+    h3 {
+      color: #4B0082;
+    }
+  </style>
+</head>
+<body>
+
+  
+<div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2> Exams Preparation</h2>
+    </div>
+    <a href="dashboard.html">← Back to Exams</a>
+  </div>
+
+  <div class="section">
+    <h3>Most Popular Written Exams </h3>
+
+    <div class="exam" onclick="window.location.href='gate.html'">
+   GATE (Graduate Aptitude Test in Engineering)
+</div>
+    <div class="exam" onclick="window.location.href='TNPSC.html'"> TNPSC</div>
+
+    <div class="exam" onclick="window.location.href='NEET.html'"> NEET</div>
+
+   <div class="exam" onclick="window.location.href='JEE.html'">JEE</div>
+   
+    <div class="exam" onclick="window.location.href='AMCAT.html'"> AMCAT </div>
+
+   <div class="exam" onclick="window.location.href='SSC.html'"> SSC </div>
+
+    <div class="exam" onclick="window.location.href='UPSC.html'"> UPSC </div>
+
+    
+
+
+  </div>
+
+</body>
+</html>

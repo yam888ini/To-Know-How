@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Learn Python - Topics</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #bca4e3, #e6e6fa);
+    }
+
+    .top-bar {
+      background-color: #413d56;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .top-bar h2 {
+      margin: 0;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    .search-container {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .search-container input[type="text"] {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 5px;
+      margin-right: 10px;
+      font-size: 14px;
+    }
+
+    .search-container button {
+      padding: 6px 12px;
+      background-color: white;
+      color: #6a5acd;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .search-container button:hover {
+      background-color: #ddd;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 6px 12px;
+      border: 1px solid white;
+      border-radius: 5px;
+      margin-left: 10px;
+    }
+
+    .section {
+      padding: 30px;
+    }
+
+    .topic {
+      background: rgb(255, 255, 255);
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+      cursor: pointer;
+    }
+
+    .topic:hover {
+      background-color: #f0f0ff;
+    }
+
+    h3 {
+      color: #4B0082;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Python Topics</h2>
+    </div>
+    <a href="languages.html">← Back to Exams</a>
+  </div>
+
+  <div class="section" id="topicsList">
+    <div class="topic" onclick="window.location.href='python_intro.html'">1. Introduction to Python</div>
+    <div class="topic">2. Variables and Data Types</div>
+    <div class="topic">3. Operators and Expressions</div>
+    <div class="topic">4. Conditional Statements (if, elif, else)</div>
+    <div class="topic">5. Loops (for, while)</div>
+    <div class="topic">6. Functions and Recursion</div>
+    <div class="topic">7. Lists, Tuples, and Sets</div>
+    <div class="topic">8. Dictionaries</div>
+    <div class="topic">9. String Handling</div>
+    <div class="topic">10. File Handling</div>
+    <div class="topic">11. Exception Handling</div>
+    <div class="topic">12. Object-Oriented Programming (OOP)</div>
+    <div class="topic">13. Modules and Packages</div>
+    <div class="topic">14. Libraries (NumPy, Pandas, Matplotlib)</div>
+    <div class="topic">15. Projects and Practice Problems</div>
+  </div>
+
+  <script>
+    function filterTopics() {
+      const input = document.getElementById('searchInput');
+      const filter = input.value.toLowerCase();
+      const topics = document.getElementsByClassName('topic');
+
+      for (let i = 0; i < topics.length; i++) {
+        const txtValue = topics[i].textContent || topics[i].innerText;
+        if (txtValue.toLowerCase().includes(filter)) {
+          topics[i].style.display = "";
+        } else {
+          topics[i].style.display = "none";
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>

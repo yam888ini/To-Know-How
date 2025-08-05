@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Skill Development</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #b76988, #9f5cb9);
+      color: #000000;
+    }
+
+    .top-bar {
+      background-color: #66244b;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar h2 {
+      margin: 0;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 6px 12px;
+      border: 1px solid rgb(64, 35, 35);
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .card {
+      background: linear-gradient(to right, #9a5671, #8a4f9c);
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    h3 {
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Skill Development</h2>
+    </div>
+    <a href="dashboard.html">← Back to Exams</a>
+  </div>
+
+  <div class="section">
+    <div class="card" onclick="window.location.href='interview.html'">
+      <h3>💼 Interview Preparation</h3>
+      <p>Practice real-world HR + technical interview questions and answers!</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='languages.html'">
+  <h3>💻 Top Trending Programming Languages</h3>
+  <p>Learn Python, JavaScript, Java, Go & more with guided roadmaps.</p>
+</div>
+
+
+    <div class="card" onclick="alert('Job prep material coming soon!')">
+      <h3>📄 Job Preparation</h3>
+      <p>Learn how to build a resume, apply to jobs, and crack online rounds!</p>
+    </div>
+
+    <div class="card" onclick="alert('Aptitude practice coming soon!')">
+      <h3>🧠 Aptitude</h3>
+      <p>Sharpen your mind with puzzles, logic, and placement-focused aptitude.</p>
+    </div>
+  </div>
+
+</body>
+</html> this one also

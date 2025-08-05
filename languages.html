@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trending Programming Languages</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e5e2d8, #d3b86d);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .top-bar {
+      background-color: #cdbc5a;
+      color: rgb(0, 0, 0);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar h2 {
+      margin: 0;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    .top-bar a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      font-size: 16px;
+      padding: 6px 12px;
+      border: 1px solid rgb(0, 0, 0);
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .card {
+      background: rgb(228, 236, 209);
+      max-width: 400px;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 50px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    h3 {
+      color: #4B0082;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Tending Languages</h2>
+    </div>
+    <a href="skills.html">← Back to Exams</a>
+  </div>
+
+  <div class="section">
+   <div class="card" onclick="window.location.href='python.html'">Python</div>
+    <div class="card"> JavaScript</div>
+    <div class="card"> Java</div>
+    <div class="card"> C++</div>
+    <div class="card"> Go</div>
+    <div class="card"> Rust</div>
+    <div class="card"> Kotlin</div>
+    <div class="card"> TypeScript</div>
+    <div class="card"> C </div>
+    <div class="card"> HTML</div>
+    <div class="card"> CSS</div>
+    <div class="card"> R</div>
+
+  </div>
+
+</body>
+</html>

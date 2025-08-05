@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Technical Interview Q&A</title>
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef1f5;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #1f2937;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding: 10px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      overflow-y: auto;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #ffffff;
+      border-bottom: 1px solid #3b3b3b;
+      padding-bottom: 10px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #d1d5db;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    .sidebar a:hover {
+      color: #60a5fa;
+    }
+
+    .content {
+      margin-left: 270px;
+      padding: 40px;
+      flex-grow: 1;
+    }
+
+    .back-button {
+      position: fixed;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #000000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #388e3c;
+    }
+
+    .question {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .question h2, .question h3 {
+      font-size: 20px;
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+
+    .question p, .answer {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    code {
+      background-color: #f4f4f4;
+      padding: 5px;
+      display: inline-block;
+      border-radius: 5px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Navigation</h2>
+    <a href="#project1">1.Explain Your Project</a>
+<a href="#project2">2.Your Role</a>
+<a href="#project3">3.Challenges</a>
+<a href="#project4">4.Tech Stack</a>
+<a href="#project5">5.Impact</a>
+<a href="#project6">6.Version Control</a>
+<a href="#project7">7.Improvements</a>
+<a href="#project8">8.Testing</a>
+
+  <a href="#project9">9.Timeline & Deadlines</a>
+
+  <a href="#project10">10.Dev Model Used</a>
+
+  <a href="#project11">11.Handling Team Conflict</a>
+
+  <a href="#project12">12.Documentation</a>
+
+  <a href="#project13">13.Scalability</a>
+
+  <a href="#project14">14.Biggest Learning</a>
+
+  <a href="#project15">15.Deployment</a>
+
+  <a href="#project16">16.Startup Potential</a>
+
+
+  </div>
+
+  <a href="interview.html" class="back-button">&larr; Back</a>
+
+  <div class="content">
+    <h1>Top HR Interview Questions and Answers</h1>
+
+    <div class="question" id="project1">
+  <h2>1. Can you explain your final year/project work?</h2>
+  <p><strong>Answer:</strong> Briefly describe the project’s title, objective, tech stack used, your role, and the outcome or impact. Structure it: <em>“My project titled XYZ aimed to solve ABC using technologies like PQR. I contributed by doing LMN. The project helped improve...”</em></p>
+</div>
+
+<div class="question" id="project2">
+  <h2>2. What was your role in the project?</h2>
+  <p><strong>Answer:</strong> Talk specifically about the modules or tasks you handled — frontend/backend, database design, logic implementation, testing, etc.</p>
+</div>
+
+<div class="question" id="project3">
+  <h2>3. What challenges did you face and how did you overcome them?</h2>
+  <p><strong>Answer:</strong> Mention a genuine problem — debugging, integration, deployment, or team coordination — and how you tackled it.</p>
+</div>
+
+<div class="question" id="project4">
+  <h2>4. Which technologies did you use and why?</h2>
+  <p><strong>Answer:</strong> Explain your choice of languages, frameworks, and tools based on project requirements (e.g., “We chose React for its component-based structure and Firebase for easy backend setup”).</p>
+</div>
+
+<div class="question" id="project5">
+  <h2>5. How did your project benefit users or solve a problem?</h2>
+  <p><strong>Answer:</strong> Discuss the real-world use case or user problem and how your solution made a difference — performance, cost, experience, automation, etc.</p>
+</div>
+
+<div class="question" id="project6">
+  <h2>6. Did you use version control or collaborate on Git?</h2>
+  <p><strong>Answer:</strong> If yes, describe your experience with Git/GitHub, using branches, pull requests, commits, and working with a team.</p>
+</div>
+
+<div class="question" id="project7">
+  <h2>7.. If given more time, what improvements would you make?</h2>
+  <p><strong>Answer:</strong> Suggest realistic upgrades like better UI, security improvements, new features, testing, optimization, or scalability.</p>
+</div>
+
+<div class="question" id="project8">
+  <h2>8. How did you test and validate your project?</h2>
+  <p><strong>Answer:</strong> Mention tools or methods used: unit testing, manual testing, user feedback, performance benchmarks, etc.</p>
+</div>
+
+<div class="question" id="project9">
+  <h2>9. How did you manage the project timeline and deadlines?</h2>
+  <p><strong>Answer:</strong> Talk about how you broke down the project into phases, used tools like Trello or a Gantt chart, and tracked progress to stay on time.</p>
+</div>
+
+<div class="question" id="project10">
+  <h2>10. Did you follow any software development models (Agile, Waterfall)?</h2>
+  <p><strong>Answer:</strong> If you followed Agile, explain how you managed iterations, sprints, or stand-ups. If not, describe your basic planning and execution phases.</p>
+</div>
+
+<div class="question" id="project11">
+  <h2>11. How did you handle team disagreements or conflicts?</h2>
+  <p><strong>Answer:</strong> Show emotional intelligence. Describe how you resolved misunderstandings with communication, role clarity, or team meetings.</p>
+</div>
+
+<div class="question" id="project12">
+  <h2>12. Did you document your project? How?</h2>
+  <p><strong>Answer:</strong> Mention README files, user manuals, system design docs, code comments, or presentation slides.</p>
+</div>
+
+<div class="question" id="project13">
+  <h2>13. How is your project scalable for a larger user base?</h2>
+  <p><strong>Answer:</strong> Explain your backend/database design, use of APIs, cloud services, or modular code that supports scaling.</p>
+</div>
+
+<div class="question" id="project14">
+  <h2>14. What was the biggest learning from your project?</h2>
+  <p><strong>Answer:</strong> Focus on personal growth — like mastering a new tech stack, working in a team, managing time, or building confidence.</p>
+</div>
+
+<div class="question" id="project15">
+  <h2>15. Have you deployed your project? If yes, how?</h2>
+  <p><strong>Answer:</strong> If applicable, explain where you hosted it — GitHub Pages, Netlify, Firebase, Heroku, etc. Also mention database or backend setup if any.</p>
+</div>
+
+<div class="question" id="project16">
+  <h2>16. Would you consider converting this project into a startup?</h2>
+  <p><strong>Answer:</strong> If yes, talk about its potential market. If no, explain that it was a learning experience or a prototype.</p>
+</div>
+
+</div>
+</body>
+</html>

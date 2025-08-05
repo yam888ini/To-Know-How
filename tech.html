@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Technical Interview Q&A</title>
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef1f5;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #1f2937;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding: 10px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      overflow-y: auto;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #ffffff;
+      border-bottom: 1px solid #3b3b3b;
+      padding-bottom: 10px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #d1d5db;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    .sidebar a:hover {
+      color: #60a5fa;
+    }
+
+    .content {
+      margin-left: 270px;
+      padding: 40px;
+      flex-grow: 1;
+    }
+
+    .back-button {
+      position: fixed;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #000000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #388e3c;
+    }
+
+    .question {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .question h2, .question h3 {
+      font-size: 20px;
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+
+    .question p, .answer {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    code {
+      background-color: #f4f4f4;
+      padding: 5px;
+      display: inline-block;
+      border-radius: 5px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Questions</h2>
+    <a href="#q1">1. Java vs JavaScript</a>
+    <a href="#q2">2. OOPs Concept</a>
+    <a href="#q3">3. Deadlock</a>
+    <a href="#q4">4. TCP vs UDP</a>
+    <a href="#q5">5. DBMS Normalization</a>
+    <a href="#q6">6. OS Components</a>
+    <a href="#q7">7. Reverse String (Python)</a>
+    <a href="#q8">8. REST vs SOAP</a>
+    <a href="#q9">9. Process vs Thread</a>
+    <a href="#q10">10. Abstraction vs Encapsulation</a>
+    <a href="#q11">11. DB Normalization</a>
+    <a href="#q12">12. SQL Joins</a>
+    <a href="#q13">13. Polymorphism</a>
+    <a href="#q14">14. Deadlock</a>
+    <a href="#q15">15. TCP vs UDP</a>
+    <a href="#q16">16. Java Inheritance</a>
+    <a href="#q17">17. Stack vs Queue</a>
+    <a href="#q18">18. Garbage Collection</a>
+  </div>
+
+  <div class="content">
+    <a href="interview.html" class="back-button">← Back</a>
+    <h1>Technical Interview Questions & Answers</h1>
+
+    <div class="question" id="q1">
+      <h2>1. What is the difference between Java and JavaScript?</h2>
+      <p><strong>Answer:</strong> Java is a statically typed, object-oriented language used for backend and enterprise apps. JavaScript is dynamically typed and primarily used for client-side web development.</p>
+    </div>
+
+    <div class="question" id="q2">
+      <h2>2. Explain the concept of OOPs (Object-Oriented Programming).</h2>
+      <p><strong>Answer:</strong> OOPs is a paradigm based on objects. Its principles are Encapsulation, Abstraction, Inheritance, and Polymorphism. It enhances modularity and code reusability.</p>
+    </div>
+
+    <div class="question" id="q3">
+      <h2>3. What is a deadlock? How can it be prevented?</h2>
+      <p><strong>Answer:</strong> Deadlock is a state where processes are stuck waiting for resources held by each other. Prevention methods include avoiding circular wait and using timeouts.</p>
+    </div>
+
+    <div class="question" id="q4">
+      <h2>4. What are the differences between TCP and UDP?</h2>
+      <p><strong>Answer:</strong> TCP is reliable and connection-oriented, whereas UDP is faster, connectionless, and used where speed is more critical than reliability (e.g., video streaming).</p>
+    </div>
+
+    <div class="question" id="q5">
+      <h2>5. Explain normalization in DBMS.</h2>
+      <p><strong>Answer:</strong> Normalization reduces data redundancy and improves integrity by organizing data into related tables. Forms include 1NF, 2NF, 3NF, and BCNF.</p>
+    </div>
+
+    <div class="question" id="q6">
+      <h2>6. What are the main components of an operating system?</h2>
+      <p><strong>Answer:</strong> Main components include Kernel, File System, Process & Memory Management, I/O system, and User Interface.</p>
+    </div>
+
+    <div class="question" id="q7">
+      <h2>7. Write a program to reverse a string in Python.</h2>
+      <code>
+def reverse_string(s):<br>
+    return s[::-1]<br>
+print(reverse_string("OpenAI"))
+      </code>
+    </div>
+
+    <div class="question" id="q8">
+      <h2>8. Explain REST vs SOAP APIs.</h2>
+      <p><strong>Answer:</strong> REST is lightweight and uses standard HTTP methods. SOAP is a protocol using XML and offers more rigid security and formal contracts.</p>
+    </div>
+
+    <div class="question" id="q9">
+      <h3>9. What is the difference between a process and a thread?</h3>
+      <div class="answer">
+        A process is independent and has its own memory. A thread shares the same memory space with other threads in a process.
+      </div>
+    </div>
+
+    <div class="question" id="q10">
+      <h3>10. What is the difference between abstraction and encapsulation?</h3>
+      <div class="answer">
+        Abstraction shows only relevant details, hiding internal complexity. Encapsulation binds data and methods together, restricting access using modifiers.
+      </div>
+    </div>
+
+    <div class="question" id="q11">
+      <h3>11. Explain normalization in databases.</h3>
+      <div class="answer">
+        Normalization organizes data into related tables to reduce redundancy and dependency, improving efficiency and integrity.
+      </div>
+    </div>
+
+    <div class="question" id="q12">
+      <h3>12. What are joins in SQL? Name types.</h3>
+      <div class="answer">
+        Joins combine rows from two or more tables. Types include INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN.
+      </div>
+    </div>
+
+    <div class="question" id="q13">
+      <h3>13. What is polymorphism in OOP?</h3>
+      <div class="answer">
+        Polymorphism lets a function behave differently based on input. Achieved via method overloading and overriding.
+      </div>
+    </div>
+
+    <div class="question" id="q14">
+      <h3>14. What is a deadlock in operating systems?</h3>
+      <div class="answer">
+        Deadlock is when processes wait on each other for resources indefinitely. Avoided through deadlock prevention strategies.
+      </div>
+    </div>
+
+    <div class="question" id="q15">
+      <h3>15. What is the difference between TCP and UDP?</h3>
+      <div class="answer">
+        TCP ensures reliable data delivery; UDP is faster but may lose or reorder packets.
+      </div>
+    </div>
+
+    <div class="question" id="q16">
+      <h3>16. Explain the concept of inheritance in Java.</h3>
+      <div class="answer">
+        Inheritance allows one class to inherit properties and behaviors from another using the <code>extends</code> keyword.
+      </div>
+    </div>
+
+    <div class="question" id="q17">
+      <h3>17. What is the difference between stack and queue?</h3>
+      <div class="answer">
+        Stack follows LIFO (Last In, First Out), while Queue follows FIFO (First In, First Out).
+      </div>
+    </div>
+
+    <div class="question" id="q18">
+      <h3>18. What is garbage collection in Java?</h3>
+      <div class="answer">
+        Garbage collection automatically frees memory by removing objects no longer referenced.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

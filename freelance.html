@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Top Freelance Jobs</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f0fdf4, #e0f7fa);
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-bar {
+      background-color: #43a047;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    top-bar {
+      background-color: #416e63;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+	
+	
+	.top-bar h2 {
+      margin: 0;
+    }
+
+    .top-bar a.home-btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      background-color: #4a4a4a;
+      border-radius: 6px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .home-box {
+      background-color: white;
+      border-radius: 10px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .top-bar h3 {
+      margin: 0;
+    }
+
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .home-box svg {
+      fill: #51478e;
+      transition: fill 0.2s ease-in-out;
+    }
+
+    .home-box:hover svg {
+      fill: #b30086;
+    }
+	
+	 .top-bar a.home-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .top-bar a.home-btn svg {
+      fill: currentColor;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 30px;
+      color: #000000;
+    }
+
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      outline: none;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+      background: #e8f5e9;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #2e7d32;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #43a047;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+ 
+<div class="top-bar">
+    <div class="top-left">
+      <a class="home-btn" href="dashboard.html" title="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+        Home
+      </a>
+      <h2>Freelancing Job Maps</h2>
+    </div>
+    <a href="jobmap.html">← Back to Exams</a>
+  </div>
+
+  <h2>Roadmap for Popular Freelance Jobs</h2>
+
+  <!-- Search Bar -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search freelance jobs..." onkeyup="filterCards()">
+  </div>
+
+  <div class="branches" id="cardContainer">
+
+    <div class="card">
+      <h3>✍ Content Writing</h3>
+      <p>Freelance blog posts, SEO articles, and website content creation.</p>
+      <a href="content.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Copywriting</h3>
+      <p>Write ad copy, landing pages, email campaigns, and brand messaging.</p>
+      <a href="copywriting.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🎨 Graphic Design</h3>
+      <p>Create logos, social media graphics, brochures, and posters.</p>
+      <a href="desi.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🎬 Video Editing</h3>
+      <p>Edit videos for YouTube, Reels, short films, and animations.</p>
+      <a href="video.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🌐 Web Development</h3>
+      <p>Build websites using HTML, CSS, JS, WordPress, or Webflow.</p>
+      <a href="web.html">Explore</a>
+    </div>
+
+
+    <div class="card">
+      <h3>📱 Social Media Manager</h3>
+      <p>Manage posts, campaigns, and analytics for brands or creators.</p>
+      <a href="social.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🔍 SEO Specialist</h3>
+      <p>Optimize websites for better Google rankings and organic traffic.</p>
+      <a href="seo.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🧍 Virtual Assistant</h3>
+      <p>Remote admin tasks like managing emails, calendars, and documents.</p>
+      <a href="va.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Translator</h3>
+      <p>Translate documents, audio, or content from one language to another.</p>
+      <a href="translate.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🎙 Voice Over Artist</h3>
+      <p>Record audio for ads, videos, e-learning, and entertainment.</p>
+      <a href="voice.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>🧾 Data Entry</h3>
+      <p>Simple typing jobs, form filling, or organizing data for clients.</p>
+      <a href="data.html">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>👨‍🏫 Online Tutoring</h3>
+      <p>Teach subjects or skills online via platforms like Zoom or Teachmint.</p>
+      <a href="tutor.html">Explore</a>
+    </div>
+
+
+  </div>
+
+  <!-- JavaScript for Search -->
+  <script>
+    function filterCards() {
+      const input = document.getElementById("searchInput").value.toLowerCase();
+      const cards = document.querySelectorAll(".card");
+
+      cards.forEach(card => {
+        const title = card.querySelector("h3").innerText.toLowerCase();
+        if (title.includes(input)) {
+          card.style.display = "";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ML Roadmap</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #b8d6e8;
+      margin: 0;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #5198b0;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #1b5e20;
+    }
+
+    .container {
+      background: white;
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-top: 40px;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #333;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .project {
+      background: #e8f5e9;
+      padding: 10px 20px;
+      margin: 10px 0;
+      border-left: 5px solid #66bb6a;
+      border-radius: 10px;
+    }
+
+    .tip {
+      background: #fff8e1;
+      padding: 10px 20px;
+      margin-top: 20px;
+      border-left: 5px solid #ffeb3b;
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #f9f9f9;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #c8e6c9;
+    }
+
+    .emoji {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+<a href="tech-jobs.html" class="back-button">← Back</a>
+
+<div class="container">
+  <h1>⚙️ DevOps Engineer Roadmap (Beginner → Expert)</h1>
+
+  <h2>🌱 Beginner Level (0–2 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Learn Linux, scripting, and system basics.</p>
+
+  <h3>✅ Core Topics</h3>
+  <ul>
+    <li>Linux Commands & Bash Scripting</li>
+    <li>Computer Networks (TCP/IP, DNS, HTTP)</li>
+    <li>Git & GitHub</li>
+  </ul>
+
+  <h3>✅ Tools to Setup</h3>
+  <ul>
+    <li>Git, GitHub CLI</li>
+    <li>VS Code, Terminal/WSL</li>
+    <li>Basic Docker installation</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">📂 Shell script to automate file backups</div>
+  <div class="project">🌐 Deploy a static website using GitHub Pages</div>
+
+  <h2>🔧 Intermediate Level (2–5 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Understand CI/CD pipelines, containers, and configuration management.</p>
+
+  <h3>✅ Key Concepts</h3>
+  <ul>
+    <li>CI/CD Basics</li>
+    <li>Docker & Docker Compose</li>
+    <li>Build tools: Maven, Gradle</li>
+    <li>Package Managers: apt, yum, pip</li>
+  </ul>
+
+  <h3>✅ Tools & Platforms</h3>
+  <ul>
+    <li>Jenkins / GitHub Actions</li>
+    <li>DockerHub</li>
+    <li>YAML, JSON</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">🐳 Dockerize a Flask/Node app</div>
+  <div class="project">🔁 Setup CI pipeline with GitHub Actions</div>
+  <div class="project">📦 Build and push Docker image to DockerHub</div>
+
+  <h2>📈 Advanced Level (5–9 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Master orchestration, cloud, and infrastructure as code.</p>
+
+  <h3>✅ Infrastructure as Code</h3>
+  <ul>
+    <li>Terraform / Ansible / AWS CloudFormation</li>
+    <li>Kubernetes (Minikube, kubectl)</li>
+    <li>Helm Charts</li>
+  </ul>
+
+  <h3>✅ Cloud & Orchestration</h3>
+  <ul>
+    <li>AWS, Azure, GCP (Basics + IAM)</li>
+    <li>EKS / AKS / GKE</li>
+    <li>Load Balancing, Auto-scaling</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">🛠️ Deploy Kubernetes cluster with Helm</div>
+  <div class="project">🌍 Terraform project to launch EC2 & RDS</div>
+  <div class="project">📡 Autoscaling web app on AWS</div>
+
+  <h2>🚀 Expert Level (9–12+ Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Learn monitoring, security, advanced DevOps tools, and prepare for certifications.</p>
+
+  <h3>✅ Monitoring & Logging</h3>
+  <ul>
+    <li>Prometheus, Grafana</li>
+    <li>ELK Stack (Elasticsearch, Logstash, Kibana)</li>
+    <li>CloudWatch, Datadog, Splunk</li>
+  </ul>
+
+  <h3>✅ Security & Performance</h3>
+  <ul>
+    <li>Secrets Management (Vault, AWS Secrets)</li>
+    <li>SSL, Firewalls, Vulnerability Scanning</li>
+    <li>Blue-Green Deployments, Canary Releases</li>
+  </ul>
+
+  <h3>✅ Certifications</h3>
+  <ul>
+    <li>✔️ AWS Certified DevOps Engineer</li>
+    <li>✔️ Docker Certified Associate</li>
+    <li>✔️ Certified Kubernetes Administrator (CKA)</li>
+  </ul>
+
+  <h3>📘 Capstone Projects</h3>
+  <div class="project">📊 Full CI/CD pipeline with Jenkins, Docker & Kubernetes</div>
+  <div class="project">📈 Monitoring system using Prometheus + Grafana</div>
+  <div class="project">🔐 Secure DevOps pipeline with Vault + SSL</div>
+
+  <h2>🛠️ Tools & Platforms</h2>
+  <table>
+    <tr>
+      <th>Category</th>
+      <th>Tools / Platforms</th>
+    </tr>
+    <tr>
+      <td>Version Control</td>
+      <td>Git, GitHub, GitLab</td>
+    </tr>
+    <tr>
+      <td>CI/CD</td>
+      <td>Jenkins, GitHub Actions, CircleCI</td>
+    </tr>
+    <tr>
+      <td>Containers</td>
+      <td>Docker, Docker Compose</td>
+    </tr>
+    <tr>
+      <td>Orchestration</td>
+      <td>Kubernetes, Helm</td>
+    </tr>
+    <tr>
+      <td>Infra as Code</td>
+      <td>Terraform, Ansible</td>
+    </tr>
+    <tr>
+      <td>Monitoring</td>
+      <td>Prometheus, Grafana, ELK</td>
+    </tr>
+    <tr>
+      <td>Cloud</td>
+      <td>AWS, GCP, Azure</td>
+    </tr>
+  </table>
+
+  <div class="tip">
+    🔧 <strong>Tips for DevOps Success:</strong>
+    <ul>
+      <li>🧠 Understand both dev & ops sides thoroughly</li>
+      <li>📁 Keep your GitHub rich with config & infra projects</li>
+      <li>⚙️ Contribute to open-source DevOps projects</li>
+      <li>📢 Follow blogs, communities, and certification paths</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>

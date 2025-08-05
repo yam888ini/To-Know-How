@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gate Preparation </title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #000000;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #fefcff;
+    }
+
+    .category {
+      margin-bottom: 50px;
+    }
+
+    .video-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: white;
+      padding: 20px;
+      box-shadow: 0 4px 10 px rgba(0,0,0,0.1);
+      max-width: 2000px;
+      margin: auto;
+      border-radius: 60px;
+    }
+    
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+    }
+
+    .title {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .duration {
+      font-size: 13px;
+      color: #000000;
+      margin-top: 4px;
+    }
+
+    a.back-btn {
+      display: inline-flexbox;
+      margin-bottom: 20px;
+      background: #6a5acd;
+      color: white;
+      padding: 8px 14px;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .materials {
+      margin-top: 40px;
+    }
+
+    .materials h2 {
+      color: #fefcff;
+    }
+
+    .materials ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .materials a {
+      color: #87ceeb;
+      text-decoration: none;
+    }
+
+    .materials a:hover {
+      text-decoration: underline;
+    }
+
+    /* Search Section */
+    .search-section {
+      margin: 20px 0;
+    }
+
+    .search-section input[type="text"],
+    .search-section select {
+      padding: 10px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      margin-right: 10px;
+    }
+
+    .search-section button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #6a5acd;
+      color: white;
+      cursor: pointer;
+    }
+
+    .search-section button:hover {
+      background-color: #5a4ab2;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="interview.html" class="back-btn">← Back to Topics</a>
+  <h1>Teachnical Interview Questions</h1>
+
+  <!-- 🔍 Search & Filter -->
+  <div class="search-section">
+    <input type="text" id="searchInput" placeholder="Search videos...">
+    <select id="timeFilter">
+      <option value="all">All Durations</option>
+      <option value="short">Less than 10 mins</option>
+      <option value="medium">10–15 mins</option>
+      <option value="long">More than 15 mins</option>
+    </select>
+    <button onclick="filterVideos()">Search</button>
+  </div>
+
+  <!-- English Videos -->
+  <div class="category">
+    
+    <div class="video-container">
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/e0E6-dRPcJA"></iframe><div class="title">Learn to answer in Technical Questions</div><div class="duration">Duration: ⏱ 8m 02s </div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/n9baKDP91ko"></iframe><div class="title">Technical-Q&A</div><div class="duration">Duration: ⏱ 12m 59s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/NYL_6cuyxMc"></iframe><div class="title">Q&A for Mechanical Engineering </div><div class="duration">Duration: ⏱ 21m 51s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/DhcbEKOYUqs"></iframe><div class="title">Technical Suppert Q&A</div><div class="duration">Duration: ⏱ 26m 17s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/RPav-6IDZxc"></iframe><div class="title">Top 10 Technical Writing Questions </div><div class="duration">Duration: ⏱ 5m 55s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/vbVf3pGdMdI"></iframe><div class="title">Technical English 1 Q&A</div><div class="duration">Duration: ⏱ 3m 04s</div></div>
+
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/PldTh9nqa44"></iframe><div class="title">15 Common Technical Q&A</div><div class="duration">Duration: ⏱ 23m 31s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/pa0CQ7Gnb8w"></iframe><div class="title">Technical Writer Interview Questions</div><div class="duration">Duration: ⏱ 6m 44s </div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/dWnubQbiBe8"></iframe><div class="title">Sure asked Technical Q&A</div><div class="duration">Duration: ⏱ 15m 34s</div></div>
+       <div class="video-card"><iframe src="https://www.youtube.com/embed/hTuMrfdFmao"></iframe><div class="title">Technical Writer Questions </div><div class="duration">Duration: ⏱ 7m 20s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/qNlarJaBbaA"></iframe><div class="title">Technical Mangaer Interview Questions</div><div class="duration">Duration: ⏱ 13m 40s</div></div>
+      <div class="video-card"><iframe src="https://www.youtube.com/embed/Gf3QsgS_MR8"></iframe><div class="title">Technical Question for Technical Recruiter</div><div class="duration">Duration: ⏱ 9m 25s</div></div>
+    </div>
+  </div>
+
+  <!-- JavaScript for Filtering -->
+  <script>
+    function filterVideos() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const timeFilter = document.getElementById('timeFilter').value;
+      const cards = document.querySelectorAll('.video-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.title').textContent.toLowerCase();
+        const durationText = card.querySelector('.duration').textContent;
+        const match = durationText.match(/(\d+)m\s*(\d*)s?/);
+        let minutes = 0;
+
+        if (match) {
+          minutes = parseInt(match[1]);
+          if (match[2]) {
+            minutes += parseInt(match[2]) / 60;
+          }
+        }
+
+        const matchesSearch = title.includes(input);
+        let matchesTime = true;
+
+        if (timeFilter === "short") {
+          matchesTime = minutes < 10;
+        } else if (timeFilter === "medium") {
+          matchesTime = minutes >= 10 && minutes <= 15;
+        } else if (timeFilter === "long") {
+          matchesTime = minutes > 15;
+        }
+
+        if (matchesSearch && matchesTime) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+   <!-- JavaScript for Filtering -->
+  <script>
+    function filterVideos() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const timeFilter = document.getElementById('timeFilter').value;
+      const cards = document.querySelectorAll('.video-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.title').textContent.toLowerCase();
+        const durationText = card.querySelector('.duration').textContent;
+        const match = durationText.match(/(\d+)m\s*(\d*)s?/);
+        let minutes = 0;
+
+        if (match) {
+          minutes = parseInt(match[1]);
+          if (match[2]) {
+            minutes += parseInt(match[2]) / 60;
+          }
+        }
+
+        const matchesSearch = title.includes(input);
+        let matchesTime = true;
+
+        if (timeFilter === "short") {
+          matchesTime = minutes < 10;
+        } else if (timeFilter === "medium") {
+          matchesTime = minutes >= 10 && minutes <= 15;
+        } else if (timeFilter === "long") {
+          matchesTime = minutes > 15;
+        }
+
+        if (matchesSearch && matchesTime) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
+
+
+</body>
+</html>

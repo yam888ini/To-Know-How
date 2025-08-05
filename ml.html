@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ML Roadmap</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #b8d6e8;
+      margin: 0;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #5198b0;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #90bdea;
+    }
+
+    .container {
+      background: white;
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-top: 40px;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #333;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .project {
+      background: #e8f5e9;
+      padding: 10px 20px;
+      margin: 10px 0;
+      border-left: 5px solid #66bb6a;
+      border-radius: 10px;
+    }
+
+    .tip {
+      background: #fff8e1;
+      padding: 10px 20px;
+      margin-top: 20px;
+      border-left: 5px solid #ffeb3b;
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #f9f9f9;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #c8e6c9;
+    }
+
+    .emoji {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+<a href="tech-jobs.html" class="back-button">← Back</a>
+
+<div class="container">
+  <h1>🤖 Machine Learning Roadmap (Beginner → Advanced)</h1>
+
+  <h2>🌱 Beginner Level (0–2 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Understand Python and basic math essential for ML.</p>
+
+  <h3>✅ Python Basics</h3>
+  <ul>
+    <li>Data types, loops, functions, OOP</li>
+    <li>Libraries: NumPy, Pandas, Matplotlib</li>
+  </ul>
+
+  <h3>✅ Math for ML</h3>
+  <ul>
+    <li>Linear Algebra (Matrices, Dot Product)</li>
+    <li>Probability (Distributions, Bayes Theorem)</li>
+    <li>Statistics (Mean, Variance, Correlation)</li>
+  </ul>
+
+  <h3>🧰 Setup Tools</h3>
+  <ul>
+    <li>Jupyter / Colab</li>
+    <li>GitHub, Git</li>
+    <li>VS Code / PyCharm</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">📊 Analyze stock data</div>
+  <div class="project">🧹 Clean and visualize messy CSV data</div>
+
+  <h2>📘 Intermediate Level (2–5 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Learn core ML algorithms and implement them.</p>
+
+  <h3>✅ Core Algorithms</h3>
+  <ul>
+    <li>Linear & Logistic Regression</li>
+    <li>KNN, Decision Trees, Random Forest</li>
+    <li>SVM, Naive Bayes</li>
+  </ul>
+
+  <h3>✅ Concepts & Evaluation</h3>
+  <ul>
+    <li>Overfitting, Underfitting</li>
+    <li>Cross Validation, Hyperparameter tuning</li>
+    <li>Evaluation Metrics: Accuracy, Confusion Matrix, ROC</li>
+  </ul>
+
+  <h3>✅ Libraries & Tools</h3>
+  <ul>
+    <li>Scikit-learn</li>
+    <li>Matplotlib, Seaborn, Plotly</li>
+    <li>Basic SQL + Pandas queries</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">🏠 House price prediction</div>
+  <div class="project">📝 Student grade predictor</div>
+  <div class="project">📨 Spam email classifier</div>
+
+  <h2>⚙️ Advanced Level (5–9 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Explore ensemble models, dimensionality reduction, and model tuning.</p>
+
+  <h3>✅ Advanced Algorithms</h3>
+  <ul>
+    <li>Gradient Boosting, XGBoost, LightGBM</li>
+    <li>PCA, t-SNE for dimensionality reduction</li>
+    <li>Clustering: K-Means, DBSCAN</li>
+  </ul>
+
+  <h3>✅ Model Optimization</h3>
+  <ul>
+    <li>GridSearchCV, RandomizedSearchCV</li>
+    <li>Feature selection, Pipeline, Imputation</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">🔍 Credit card fraud detection</div>
+  <div class="project">🚗 Car price prediction using XGBoost</div>
+  <div class="project">🧠 Personality prediction based on survey</div>
+
+  <h2>🚀 Deployment & Production (9–12+ Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Deploy models and work on end-to-end ML systems.</p>
+
+  <h3>✅ MLOps & Deployment</h3>
+  <ul>
+    <li>Model APIs using Flask / FastAPI</li>
+    <li>Model Dashboard using Streamlit / Gradio</li>
+    <li>CI/CD, Docker, Heroku, AWS</li>
+  </ul>
+
+  <h3>✅ Real-World Skills</h3>
+  <ul>
+    <li>Data versioning (DVC)</li>
+    <li>Model monitoring</li>
+    <li>Working with pipelines (Airflow / Prefect)</li>
+  </ul>
+
+  <h3>📘 Capstone Projects</h3>
+  <div class="project">📈 Stock market predictor</div>
+  <div class="project">🏥 Medical diagnosis assistant</div>
+  <div class="project">🎯 Customer churn prediction</div>
+  <div class="project">📦 ML model API + dashboard</div>
+
+  <h2>🛠️ Tools & Platforms</h2>
+  <table>
+    <tr>
+      <th>Category</th>
+      <th>Tools / Platforms</th>
+    </tr>
+    <tr>
+      <td>IDE / Notebooks</td>
+      <td>Jupyter, Colab, VS Code</td>
+    </tr>
+    <tr>
+      <td>ML Libraries</td>
+      <td>Scikit-learn, XGBoost, LightGBM</td>
+    </tr>
+    <tr>
+      <td>Visualization</td>
+      <td>Seaborn, Matplotlib, Plotly</td>
+    </tr>
+    <tr>
+      <td>Deployment</td>
+      <td>Flask, Streamlit, Docker, Heroku</td>
+    </tr>
+    <tr>
+      <td>Data Handling</td>
+      <td>Pandas, NumPy, SQL</td>
+    </tr>
+    <tr>
+      <td>Practice</td>
+      <td>Kaggle, DrivenData, LeetCode</td>
+    </tr>
+  </table>
+
+  <div class="tip">
+    🎯 <strong>Tips to Grow:</strong>
+    <ul>
+      <li>🎓 Learn by building real projects</li>
+      <li>📂 Keep your GitHub updated</li>
+      <li>🧠 Contribute to open source ML projects</li>
+      <li>📝 Document your learning on blogs or LinkedIn</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>

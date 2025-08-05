@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ML Roadmap</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #b8d6e8;
+      margin: 0;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      padding: 10px 20px;
+      background-color: #5198b0;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back-button:hover {
+      background-color: #1565c0;
+    }
+
+    .container {
+      background: white;
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #1976d2;
+      margin-top: 40px;
+    }
+
+    h3 {
+      margin-top: 25px;
+      color: #333;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .project {
+      background: #e3f2fd;
+      padding: 10px 20px;
+      margin: 10px 0;
+      border-left: 5px solid #42a5f5;
+      border-radius: 10px;
+    }
+
+    .tip {
+      background: #fffde7;
+      padding: 10px 20px;
+      margin-top: 20px;
+      border-left: 5px solid #fdd835;
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #f9f9f9;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #bbdefb;
+    }
+
+    .emoji {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+<a href="tech-jobs.html" class="back-button">← Back</a>
+
+<div class="container">
+  <h1>☁️ Cloud Computing Roadmap (Beginner → Advanced)</h1>
+
+  <h2>🌱 Beginner Level (0–2 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Understand cloud fundamentals and services.</p>
+
+  <h3>✅ Basics to Learn</h3>
+  <ul>
+    <li>What is Cloud Computing?</li>
+    <li>Service Models: IaaS, PaaS, SaaS</li>
+    <li>Deployment Models: Public, Private, Hybrid, Multi-cloud</li>
+  </ul>
+
+  <h3>✅ Platforms Overview</h3>
+  <ul>
+    <li>AWS, Azure, Google Cloud (GCP)</li>
+    <li>Free tier setup (AWS Educate / Azure for Students)</li>
+  </ul>
+
+  <h3>📘 Mini Projects</h3>
+  <div class="project">🖥️ Host a static website on AWS S3</div>
+  <div class="project">☁️ Create a virtual machine on AWS EC2</div>
+
+  <h2>🧩 Intermediate Level (2–5 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Understand core cloud services and architecture.</p>
+
+  <h3>✅ Services to Explore</h3>
+  <ul>
+    <li>Storage: S3, Blob, GCS</li>
+    <li>Compute: EC2, App Engine, Azure VMs</li>
+    <li>Databases: RDS, DynamoDB, BigQuery</li>
+    <li>Networking: VPC, Load Balancer, DNS</li>
+  </ul>
+
+  <h3>✅ Concepts</h3>
+  <ul>
+    <li>IAM & Permissions</li>
+    <li>High Availability, Scalability</li>
+    <li>Cost Optimization</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">📦 Deploy a backend API using EC2 + RDS</div>
+  <div class="project">🔐 Set up IAM roles and policies for a project</div>
+  <div class="project">📊 Create a data pipeline using S3 + Lambda</div>
+
+  <h2>🚀 Advanced Level (5–9 Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Master automation, DevOps, and architecture best practices.</p>
+
+  <h3>✅ Advanced Services</h3>
+  <ul>
+    <li>Lambda Functions (Serverless)</li>
+    <li>API Gateway, CloudFront</li>
+    <li>CloudWatch, CloudTrail</li>
+    <li>Containerization: Docker, Kubernetes (EKS, GKE, AKS)</li>
+  </ul>
+
+  <h3>✅ DevOps & Automation</h3>
+  <ul>
+    <li>CI/CD: CodePipeline, GitHub Actions</li>
+    <li>Infrastructure as Code: Terraform, CloudFormation</li>
+    <li>Monitoring & Logging Tools</li>
+  </ul>
+
+  <h3>📘 Projects</h3>
+  <div class="project">🛠️ Build serverless todo app with Lambda + DynamoDB</div>
+  <div class="project">🐳 Deploy Dockerized app on EKS/GKE</div>
+  <div class="project">📦 Auto-deploy app using Terraform + GitHub Actions</div>
+
+  <h2>🌐 Cloud Career Paths (9–12+ Months)</h2>
+  <h3>🎯 Goal:</h3>
+  <p>Choose your specialization & earn certifications.</p>
+
+  <h3>✅ Career Roles</h3>
+  <ul>
+    <li>Cloud Developer</li>
+    <li>Cloud Architect</li>
+    <li>DevOps Engineer</li>
+    <li>Cloud Security Engineer</li>
+  </ul>
+
+  <h3>✅ Top Certifications</h3>
+  <ul>
+    <li>☁️ AWS Certified Solutions Architect</li>
+    <li>🔐 Azure Administrator Associate</li>
+    <li>🧠 Google Cloud Professional Data Engineer</li>
+    <li>🌍 Certified Kubernetes Administrator (CKA)</li>
+  </ul>
+
+  <h3>📘 Capstone Projects</h3>
+  <div class="project">🏥 Healthcare app on Kubernetes with CI/CD</div>
+  <div class="project">📈 Real-time dashboard using serverless + API Gateway</div>
+  <div class="project">🗂️ Secure cloud file-sharing app with IAM</div>
+
+  <h2>🛠️ Tools & Platforms</h2>
+  <table>
+    <tr>
+      <th>Category</th>
+      <th>Tools / Platforms</th>
+    </tr>
+    <tr>
+      <td>Cloud Providers</td>
+      <td>AWS, Azure, GCP, IBM Cloud</td>
+    </tr>
+    <tr>
+      <td>DevOps</td>
+      <td>GitHub Actions, CodePipeline, Jenkins</td>
+    </tr>
+    <tr>
+      <td>Infrastructure</td>
+      <td>Terraform, CloudFormation</td>
+    </tr>
+    <tr>
+      <td>Monitoring</td>
+      <td>CloudWatch, Prometheus, Grafana</td>
+    </tr>
+    <tr>
+      <td>Containers</td>
+      <td>Docker, Kubernetes, Helm</td>
+    </tr>
+    <tr>
+      <td>Cert Practice</td>
+      <td>Whizlabs, Udemy, ACloudGuru</td>
+    </tr>
+  </table>
+
+  <div class="tip">
+    💡 <strong>Tips to Grow:</strong>
+    <ul>
+      <li>☁️ Build small cloud projects weekly</li>
+      <li>📒 Document your journey on blogs or LinkedIn</li>
+      <li>🎓 Follow official cloud certification paths</li>
+      <li>🛠️ Participate in AWS & Azure hackathons or challenges</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
